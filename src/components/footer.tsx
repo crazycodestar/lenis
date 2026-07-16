@@ -59,7 +59,7 @@ export function Footer() {
                 </span>
               </Link>
               <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
-                Find, qualify, and manage leads with AI—so your sales team
+                Find, qualify, and manage leads with AI, so your sales team
                 spends time closing, not searching.
               </p>
             </div>

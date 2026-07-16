@@ -184,7 +184,7 @@ function CustomersPage() {
             Ready to join them?
           </h2>
           <p className="text-muted-foreground max-w-md">
-            Start finding qualified leads in minutes—or talk to us about your
+            Start finding qualified leads in minutes, or talk to us about your
             team.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">

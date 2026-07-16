@@ -36,7 +36,7 @@ export function DeveloperFeatures() {
                 Triggers and email follow-ups on autopilot
               </FeatureItemTitle>
               <FeatureItemDescription className="max-w-md">
-                Kick off sequences from opens, replies, or custom events—and
+                Kick off sequences from opens, replies, or custom events, and
                 keep nudging leads with timely follow-ups until they engage.
               </FeatureItemDescription>
             </FeatureItemContent>
@@ -63,7 +63,7 @@ export function DeveloperFeatures() {
                 Triggers and email follow-ups on autopilot
               </FeatureItemTitle>
               <FeatureItemDescription className="max-w-md text-center">
-                Kick off sequences from opens, replies, or custom events—and
+                Kick off sequences from opens, replies, or custom events, and
                 keep nudging leads with timely follow-ups until they engage.
               </FeatureItemDescription>
             </FeatureItemContent>

@@ -25,7 +25,7 @@ export const AutomationFeature = () => {
           <div className="flex flex-col gap-4">
             <FeatureDescription>
               Set triggers once, then let Lenis handle email follow-ups and
-              LinkedIn DM replies—so every conversation stays warm without you
+              LinkedIn DM replies, so every conversation stays warm without you
               living in your inbox.
             </FeatureDescription>
             <Button
@@ -47,7 +47,7 @@ export const AutomationFeature = () => {
                 Triggers and email follow-ups on autopilot
               </FeatureItemTitle>
               <FeatureItemDescription className="max-w-md">
-                Kick off sequences from opens, replies, or custom events—and
+                Kick off sequences from opens, replies, or custom events, and
                 keep nudging leads with timely follow-ups until they engage.
               </FeatureItemDescription>
             </FeatureItemContent>
@@ -61,7 +61,7 @@ export const AutomationFeature = () => {
                 Triggers and email follow-ups on autopilot
               </FeatureItemTitle>
               <FeatureItemDescription className="max-w-md">
-                Kick off sequences from opens, replies, or custom events—and
+                Kick off sequences from opens, replies, or custom events, and
                 keep nudging leads with timely follow-ups until they engage.
               </FeatureItemDescription>
             </FeatureItemContent>

@@ -49,14 +49,14 @@ export const changelogEntries: ChangelogEntry[] = [
       },
       {
         type: "paragraph",
-        text: "Existing saved searches keep working—open any search and toggle “Intent scoring” to try the new model.",
+        text: "Existing saved searches keep working. Open any search and toggle “Intent scoring” to try the new model.",
       },
     ],
   },
   {
     title: "Autopilot follow-ups",
     description:
-      "Trigger email and LinkedIn sequences from opens, replies, or custom events—and keep conversations warm.",
+      "Trigger email and LinkedIn sequences from opens, replies, or custom events, and keep conversations warm.",
     date: "2026-06-17",
     dateLabel: "Jun 17, 2026",
     shortDate: "Jun 17",
@@ -103,7 +103,7 @@ export const changelogEntries: ChangelogEntry[] = [
     body: [
       {
         type: "paragraph",
-        text: "Before every booked call, Lenis assembles a brief with recent emails, deal notes, and suggested talking points—so prep takes minutes, not tabs.",
+        text: "Before every booked call, Lenis assembles a brief with recent emails, deal notes, and suggested talking points, so prep takes minutes, not tabs.",
       },
       {
         type: "list",

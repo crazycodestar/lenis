@@ -15,7 +15,7 @@ const features = [
   {
     title: "Role-based access control",
     description:
-      "Give every seat the right permissions—from SDRs to admins—without exposing sensitive pipeline data.",
+      "Give every seat the right permissions, from SDRs to admins, without exposing sensitive pipeline data.",
   },
   {
     title: "SOC 2 & GDPR compliance",
@@ -38,7 +38,7 @@ export function Security() {
             Ready for Enterprise
           </h2>
           <p className="mb-4 text-muted-foreground text-xl max-w-2xl">
-            Security and compliance built in—so IT can approve Lenis as fast as
+            Security and compliance built in, so IT can approve Lenis as fast as
             your sales team can adopt it.
           </p>
           <Button

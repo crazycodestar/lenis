@@ -137,7 +137,7 @@ export function NotFound() {
               ease: [0.22, 1, 0.36, 1],
             }}
           >
-            The lead you were chasing doesn&apos;t live here. Head home—or tell
+            The lead you were chasing doesn&apos;t live here. Head home, or tell
             us what you were looking for.
           </motion.p>
 

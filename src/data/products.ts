@@ -4,7 +4,7 @@ export const leadGenerationProduct: ProductPageContent = {
   label: "Lead generation",
   title: "Find leads that are interested in your product.",
   description:
-    "Describe your ICP once and Lenis finds, qualifies, and ranks prospects that actually fit—so your team starts every week with conversations worth having.",
+    "Describe your ICP once and Lenis finds, qualifies, and ranks prospects that actually fit, so your team starts every week with conversations worth having.",
   modules: [
     {
       title: "From prompt to pipeline in minutes.",
@@ -21,7 +21,7 @@ export const leadGenerationProduct: ProductPageContent = {
         {
           title: "AI qualification that stays precise",
           description:
-            "Every lead is scored against your criteria—company size, role, industry, and signals—so low-fit noise never reaches the queue.",
+            "Every lead is scored against your criteria (company size, role, industry, and signals), so low-fit noise never reaches the queue.",
         },
         {
           title: "Enrichment built into the search",
@@ -38,7 +38,7 @@ export const leadGenerationProduct: ProductPageContent = {
         {
           title: "Saved searches and alerts",
           description:
-            "Lock in your best prompts and get notified when new matching leads appear—without re-running the same query every Monday.",
+            "Lock in your best prompts and get notified when new matching leads appear, without re-running the same query every Monday.",
         },
         {
           title: "Team-wide ICP playbooks",
@@ -54,12 +54,12 @@ export const automationProduct: ProductPageContent = {
   label: "Automation",
   title: "Automate outreach that never drops the ball.",
   description:
-    "Set triggers once, then let Lenis handle email follow-ups and LinkedIn DM replies—so every conversation stays warm without you living in your inbox.",
+    "Set triggers once, then let Lenis handle email follow-ups and LinkedIn DM replies, so every conversation stays warm without you living in your inbox.",
   modules: [
     {
       title: "Sequences that respond to real signals.",
       description:
-        "Kick off and adapt outreach from opens, replies, and custom events—then keep nudging until a lead engages or you step in.",
+        "Kick off and adapt outreach from opens, replies, and custom events, then keep nudging until a lead engages or you step in.",
       hero: true,
       features: [
         {
@@ -71,7 +71,7 @@ export const automationProduct: ProductPageContent = {
         {
           title: "Branching that feels human",
           description:
-            "Route replies, no-shows, and positive signals into the next best step—without rebuilding the playbook for every edge case.",
+            "Route replies, no-shows, and positive signals into the next best step, without rebuilding the playbook for every edge case.",
         },
         {
           title: "Guardrails for brand and compliance",
@@ -102,7 +102,7 @@ export const automationProduct: ProductPageContent = {
 
 export const meetingsProduct: ProductPageContent = {
   label: "Meetings",
-  title: "Walk into every meeting prepared—and leave with notes taken.",
+  title: "Walk into every meeting prepared, and leave with notes taken.",
   description:
     "Schedule calls that sync with your calendar, pull client context into one place before you join, and let AI capture the conversation so nothing slips through.",
   modules: [
@@ -115,7 +115,7 @@ export const meetingsProduct: ProductPageContent = {
         {
           title: "Schedule meetings that sync with your calendar",
           description:
-            "Book from Lenis and keep everything aligned with your calendar—no back-and-forth over availability.",
+            "Book from Lenis and keep everything aligned with your calendar, with no back-and-forth over availability.",
           wide: true,
         },
         {
@@ -131,7 +131,7 @@ export const meetingsProduct: ProductPageContent = {
       ],
     },
     {
-      title: "Context in, notes out—without the busywork.",
+      title: "Context in, notes out, without the busywork.",
       description:
         "Prepare from one brief, stay present on the call, and leave with action items already captured.",
       features: [
@@ -143,7 +143,7 @@ export const meetingsProduct: ProductPageContent = {
         {
           title: "AI note-taking in every call",
           description:
-            "Lenis captures key points, action items, and next steps—so you stay present and still leave with a clear record.",
+            "Lenis captures key points, action items, and next steps, so you stay present and still leave with a clear record.",
         },
       ],
     },

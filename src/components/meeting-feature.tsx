@@ -20,7 +20,7 @@ export const MeetingFeature = () => {
       <SectionContent className="pb-0 flex flex-col gap-12">
         <FeatureHeader>
           <FeatureTitle>
-            Walk into every meeting prepared—and leave with notes taken.
+            Walk into every meeting prepared, and leave with notes taken.
           </FeatureTitle>
           <div className="flex flex-col gap-4">
             <FeatureDescription>
@@ -48,7 +48,8 @@ export const MeetingFeature = () => {
               </FeatureItemTitle>
               <FeatureItemDescription className="max-w-md">
                 Book meetings from Lenis and keep everything in sync with your
-                calendar—no double-bookings, no back-and-forth over availability.
+                calendar, with no double-bookings and no back-and-forth over
+                availability.
               </FeatureItemDescription>
             </FeatureItemContent>
           </FeatureItem>
@@ -74,7 +75,7 @@ export const MeetingFeature = () => {
               <FeatureItemTitle>AI note-taking in every call</FeatureItemTitle>
               <FeatureItemDescription>
                 Let Lenis capture key points, action items, and next steps
-                during the meeting—so you can stay present and still leave with
+                during the meeting, so you can stay present and still leave with
                 a clear record.
               </FeatureItemDescription>
             </FeatureItemContent>

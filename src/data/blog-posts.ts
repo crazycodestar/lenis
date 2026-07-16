@@ -26,7 +26,7 @@ export const blogPosts: BlogPost[] = [
   {
     title: "Building a sales stack that talks to itself",
     excerpt:
-      "Connect CRM, LinkedIn, and outreach tools so data flows—and reps stop copying between tabs.",
+      "Connect CRM, LinkedIn, and outreach tools so data flows, and reps stop copying between tabs.",
     category: "Integrations",
     date: "May 4, 2026",
     href: "#",
@@ -42,7 +42,7 @@ export const blogPosts: BlogPost[] = [
   {
     title: "LinkedIn DMs that book meetings (without sounding robotic)",
     excerpt:
-      "Templates and AI-assisted replies that stay human—and get more first conversations on the calendar.",
+      "Templates and AI-assisted replies that stay human, and get more first conversations on the calendar.",
     category: "Outreach",
     date: "Apr 2, 2026",
     href: "#",
@@ -50,7 +50,7 @@ export const blogPosts: BlogPost[] = [
   {
     title: "What changed when we replaced our lead list vendor",
     excerpt:
-      "One team's move from static CSVs to on-demand ICP matching—and the pipeline metrics that followed.",
+      "One team's move from static CSVs to on-demand ICP matching, and the pipeline metrics that followed.",
     category: "Customers",
     date: "Mar 21, 2026",
     href: "#",
@@ -66,7 +66,7 @@ export const blogPosts: BlogPost[] = [
   {
     title: "A simple weekly rhythm for AI-assisted prospecting",
     excerpt:
-      "Monday search, midweek outreach, Friday review—how teams keep momentum without burning out.",
+      "Monday search, midweek outreach, Friday review: how teams keep momentum without burning out.",
     category: "Playbooks",
     date: "Feb 14, 2026",
     href: "#",

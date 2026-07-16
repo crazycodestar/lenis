@@ -13,7 +13,7 @@ export function Cta() {
               Start finding better leads today
             </h2>
             <p className="text-muted-foreground text-xl">
-              Describe your ideal customer and Lenis builds the pipeline—so your
+              Describe your ideal customer and Lenis builds the pipeline, so your
               team spends time closing, not searching.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
