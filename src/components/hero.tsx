@@ -14,7 +14,7 @@ export function Hero() {
             className="animate-hero-enter-blur group mb-4 inline-flex items-center gap-2 rounded-full border border-border bg-muted px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
             style={{ animationDelay: "1300ms" }}
           >
-            <span className="font-medium text-foreground">
+            <span className="font-medium text-foreground truncate max-w-[250px] sm:max-w-full">
               From prompt to pipeline: how AI finds your best leads
             </span>
             <ArrowRight className="size-4 shrink-0 text-foreground transition-transform group-hover:translate-x-0.5" />
@@ -24,10 +24,16 @@ export function Hero() {
             className="animate-hero-enter max-w-4xl text-4xl font-medium tracking-normal text-pretty text-muted-foreground sm:text-5xl"
             style={{ animationDelay: "0ms" }}
           >
-            <span className="text-foreground">
-              Find, qualify, and manage leads with AI.
-            </span>{" "}
-            Describe your ideal customer and Lenis handles the rest
+            <span className="sm:hidden">
+              <span className="text-foreground">Find leads with AI.</span> So
+              you only focus on closing deals.
+            </span>
+            <span className="hidden sm:inline">
+              <span className="text-foreground">
+                Find, qualify, and manage leads with AI.
+              </span>{" "}
+              Describe your ideal customer and Lenis handles the rest
+            </span>
           </h1>
 
           <FindLeadsForm
@@ -36,7 +42,7 @@ export function Hero() {
           />
         </div>
         <div
-          className="animate-hero-enter mt-24 aspect-video w-full rounded-lg bg-muted p-1 mask-[linear-gradient(to_bottom,black,black_65%,transparent_100%)]"
+          className="animate-hero-enter mt-24 w-full rounded-lg bg-muted p-1 mask-[linear-gradient(to_bottom,black,black_65%,transparent_100%)]"
           style={{ animationDelay: "600ms" }}
         >
           <ProductDemo />
