@@ -20,6 +20,7 @@ export function Integrations() {
             <Button
               variant="ghost"
               className="text-foreground"
+              nativeButton={false}
               render={<Link to="/integrations" />}
             >
               Browse integrations <ArrowRightIcon />

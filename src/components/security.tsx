@@ -44,6 +44,7 @@ export function Security() {
           <Button
             variant="ghost"
             className="w-fit -ml-2 text-foreground"
+            nativeButton={false}
             render={<Link to="/contact" />}
           >
             Talk to security <ArrowRightIcon />

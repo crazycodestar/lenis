@@ -23,6 +23,7 @@ export function Blog() {
           <Button
             variant="ghost"
             className="w-fit -ml-2 text-foreground"
+            nativeButton={false}
             render={<Link to="/blog" />}
           >
             View all posts <ArrowRightIcon />

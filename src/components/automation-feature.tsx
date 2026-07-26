@@ -31,6 +31,7 @@ export const AutomationFeature = () => {
             <Button
               variant="ghost"
               className="w-fit -ml-2 text-foreground"
+              nativeButton={false}
               render={<Link to="/product/automation" />}
             >
               Explore automation <ArrowRightIcon />

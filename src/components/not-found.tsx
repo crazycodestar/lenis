@@ -151,13 +151,18 @@ export function NotFound() {
               ease: [0.22, 1, 0.36, 1],
             }}
           >
-            <Button className="h-9 px-5" render={<Link to="/" />}>
+            <Button
+              className="h-9 px-5"
+              nativeButton={false}
+              render={<Link to="/" />}
+            >
               <ArrowLeftIcon data-icon="inline-start" />
               Back home
             </Button>
             <Button
               variant="outline"
               className="h-9 px-5"
+              nativeButton={false}
               render={<Link to="/contact" />}
             >
               Contact us

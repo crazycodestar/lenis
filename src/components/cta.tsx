@@ -13,16 +13,21 @@ export function Cta() {
               Start finding better leads today
             </h2>
             <p className="text-muted-foreground text-xl">
-              Describe your ideal customer and Lenis builds the pipeline, so your
-              team spends time closing, not searching.
+              Describe your ideal customer and Lenis builds the pipeline, so
+              your team spends time closing, not searching.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
-              <Button className="h-9 px-5" render={<Link to="/pricing" />}>
+              <Button
+                className="h-9 px-5"
+                nativeButton={false}
+                render={<Link to="/pricing" />}
+              >
                 Get started free
               </Button>
               <Button
                 variant="outline"
                 className="h-9 px-5"
+                nativeButton={false}
                 render={<Link to="/contact" />}
               >
                 Talk to sales

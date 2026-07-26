@@ -188,8 +188,14 @@ function CustomersPage() {
             team.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
-            <Button render={<Link to="/pricing" />}>View pricing</Button>
-            <Button variant="outline" render={<Link to="/contact" />}>
+            <Button nativeButton={false} render={<Link to="/pricing" />}>
+              View pricing
+            </Button>
+            <Button
+              variant="outline"
+              nativeButton={false}
+              render={<Link to="/contact" />}
+            >
               Contact sales
             </Button>
           </div>

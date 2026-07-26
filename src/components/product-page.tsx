@@ -48,12 +48,17 @@ export function ProductPage({ content }: { content: ProductPageContent }) {
               <div className="flex flex-col gap-6">
                 <FeatureDescription>{content.description}</FeatureDescription>
                 <div className="flex flex-wrap items-center gap-3">
-                  <Button className="h-9 px-5" render={<Link to="/pricing" />}>
+                  <Button
+                    className="h-9 px-5"
+                    nativeButton={false}
+                    render={<Link to="/pricing" />}
+                  >
                     Get started free
                   </Button>
                   <Button
                     variant="outline"
                     className="h-9 px-5"
+                    nativeButton={false}
                     render={<Link to="/contact" />}
                   >
                     Talk to sales

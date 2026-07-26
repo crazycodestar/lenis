@@ -196,7 +196,11 @@ function IntegrationsPage() {
               directory.
             </p>
           </div>
-          <Button className="h-9 px-5" render={<Link to="/contact" />}>
+          <Button
+            className="h-9 px-5"
+            nativeButton={false}
+            render={<Link to="/contact" />}
+          >
             Start building
           </Button>
         </SectionContent>

@@ -86,7 +86,7 @@ const folderGroups: NavGroup[] = [
 export function Sidebar() {
   const activeValue = "home";
   return (
-    <div className="w-full h-full bg-neutral-50 px-3 py-3 flex flex-col gap-4">
+    <div className="w-full h-full bg-neutral-100/80 px-3 py-3 flex flex-col gap-4">
       <div className="flex items-center gap-2 py-1">
         <div className="size-5 bg-violet-500 rounded-sm" />
         <div className="flex items-center gap-0.5">

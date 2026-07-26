@@ -236,6 +236,7 @@ function PricingPage() {
                   <Button
                     className="mt-auto w-full"
                     variant="outline"
+                    nativeButton={false}
                     render={<Link to="/contact" />}
                   >
                     {tier.cta}
@@ -327,6 +328,7 @@ function PricingPage() {
                     key={tier.id}
                     className="w-full"
                     variant="outline"
+                    nativeButton={false}
                     render={<Link to="/contact" />}
                   >
                     {tier.cta}

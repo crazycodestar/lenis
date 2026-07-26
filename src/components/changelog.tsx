@@ -76,6 +76,7 @@ export function Changelog({
             <Button
               variant="ghost"
               className="w-fit -ml-2 text-foreground"
+              nativeButton={false}
               render={<Link to="/changelog" />}
             >
               View all <ArrowRightIcon />
