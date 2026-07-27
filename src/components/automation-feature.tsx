@@ -13,6 +13,7 @@ import {
   FeatureDescription,
 } from "./ui/features";
 import { Button } from "./ui/button";
+import { LeadKanban } from "./lead-kanban";
 
 export const AutomationFeature = () => {
   return (
@@ -27,21 +28,21 @@ export const AutomationFeature = () => {
               Set triggers once, then let Lenis handle email follow-ups and
               LinkedIn DM replies, so every conversation stays warm without you
               living in your inbox.
+              <Button
+                variant="ghost"
+                className="w-fit -ml-2.5 text-foreground"
+                nativeButton={false}
+                render={<Link to="/product/automation" />}
+              >
+                Explore automation <ArrowRightIcon />
+              </Button>
             </FeatureDescription>
-            <Button
-              variant="ghost"
-              className="w-fit -ml-2 text-foreground"
-              nativeButton={false}
-              render={<Link to="/product/automation" />}
-            >
-              Explore automation <ArrowRightIcon />
-            </Button>
           </div>
         </FeatureHeader>
         <Features className="lg:grid-cols-2 pb-0">
           <FeatureItem className="lg:col-span-2">
             <FeatureItemImage>
-              <div className="min-h-[450px]"></div>
+              <LeadKanban />
             </FeatureItemImage>
             <FeatureItemContent>
               <FeatureItemTitle>

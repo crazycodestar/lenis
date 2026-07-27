@@ -27,15 +27,15 @@ export const MeetingFeature = () => {
               Schedule calls that sync with your calendar, pull client context
               into one place before you join, and let AI capture the
               conversation so nothing slips through.
+              <Button
+                variant="ghost"
+                className="w-fit -ml-2.5 text-foreground"
+                nativeButton={false}
+                render={<Link to="/product/meetings" />}
+              >
+                Explore meetings <ArrowRightIcon />
+              </Button>
             </FeatureDescription>
-            <Button
-              variant="ghost"
-              className="w-fit -ml-2 text-foreground"
-              nativeButton={false}
-              render={<Link to="/product/meetings" />}
-            >
-              Explore meetings <ArrowRightIcon />
-            </Button>
           </div>
         </FeatureHeader>
         <Features className="lg:grid-cols-2 pb-0">

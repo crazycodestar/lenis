@@ -18,7 +18,7 @@ export function SectionContent({
   className,
 }: PropsWithChildren<{ className?: string }>) {
   return (
-    <div className={cn("container sm:border-x mx-auto px-6 py-24", className)}>
+    <div className={cn("container sm:border-x mx-auto py-24", className)}>
       {children}
     </div>
   );

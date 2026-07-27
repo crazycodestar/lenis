@@ -24,7 +24,7 @@ export function FeatureTitle({
   return (
     <h2
       className={cn(
-        "max-w-4xl text-2xl font-medium tracking-normal text-pretty text-foreground sm:text-3xl",
+        "px-6 max-w-4xl text-2xl font-medium tracking-normal text-pretty text-foreground sm:text-3xl",
         className,
       )}
     >
@@ -38,7 +38,14 @@ export function FeatureDescription({
   className,
 }: PropsWithChildren<{ className?: string }>) {
   return (
-    <p className={cn("text-muted-foreground text-xl", className)}>{children}</p>
+    <p
+      className={cn(
+        "px-6 flex flex-col gap-2 text-muted-foreground text-xl",
+        className,
+      )}
+    >
+      {children}
+    </p>
   );
 }
 
@@ -73,7 +80,9 @@ export function FeatureItemImage({
   children,
   className,
 }: PropsWithChildren<{ className?: string }>) {
-  return <div className={cn("overflow-hidden", className)}>{children}</div>;
+  return (
+    <div className={cn("flex-1 overflow-hidden", className)}>{children}</div>
+  );
 }
 
 export function FeatureItemTitle({
@@ -100,5 +109,5 @@ export function FeatureItemContent({
   children,
   className,
 }: PropsWithChildren<{ className?: string }>) {
-  return <div className={cn("pb-6", className)}>{children}</div>;
+  return <div className={cn("pb-6 px-6", className)}>{children}</div>;
 }

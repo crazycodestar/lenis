@@ -14,7 +14,7 @@ export function DeveloperFeatures() {
   return (
     <Section id="developer-features" className="developer bg-background">
       <SectionContent className="flex flex-col gap-12">
-        <div className="flex flex-col">
+        <div className="flex flex-col px-6">
           <h2 className="mb-1 text-2xl font-medium tracking-normal text-pretty text-foreground sm:text-3xl">
             Developer-friendly
           </h2>
