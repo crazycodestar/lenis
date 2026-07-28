@@ -147,20 +147,20 @@ export function LeadKanban() {
   return (
     <div
       ref={containerRef}
-      className="relative bg-muted/30 flex h-full max-h-[880px] gap-3 overflow-hidden pl-24 pt-24 mask-[linear-gradient(to_bottom,black,black_75%,transparent_100%)]"
+      className="relative bg-muted/30 flex h-full max-h-[880px] gap-3 overflow-hidden pl-24 pt-24 bg-[linear-gradient(to_bottom,var(--color-neutral-100),var(--color-neutral-50)_25%,var(--color-neutral-50)_100%)] mask-[linear-gradient(to_bottom,black,black_75%,transparent_100%)]"
     >
-      <div className="absolute inset-0 -z-10 h-full w-full bg-background bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:14px_14px]" />
+      <div className="absolute inset-0 -z-10 h-full w-full bg-transparent bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:14px_14px]" />
 
       <motion.div
         initial={{ x: 0 }}
         animate={
           isInView
             ? {
-                x: [0, 0, 310, 310],
-                rotateZ: [0, 5, 5, 0],
-                ["--y" as string]: [0, 25, 25, 0],
-                ["--blur" as string]: [0, 50, 50, 0],
-                ["--spread" as string]: [-50, -12, -12, -50],
+                x: [0, 0, 310, 310, 310],
+                rotateZ: [0, 2, 2, 2, 0],
+                ["--y" as string]: [0, 10, 10, 10, 0],
+                ["--blur" as string]: [0, 25, 25, 25, 0],
+                ["--spread" as string]: [-50, -3, -3, -3, -50],
               }
             : {
                 x: 0,
@@ -171,8 +171,8 @@ export function LeadKanban() {
         }
         transition={{
           ...easeOut,
-          duration: 1.1,
-          times: [0, 0.1, 0.9, 1],
+          duration: 1,
+          times: [0, 0.1, 0.5, 0.8, 1],
           delay: 0.45,
         }}
         className="absolute rounded-md left-[415px] top-[137px] z-10"
@@ -277,7 +277,7 @@ export function LeadKanban() {
         <motion.div
           initial={{ y: 0 }}
           animate={isInView ? { y: 218 } : { y: 0 }}
-          transition={{ ...easeOut, delay: 1.1 }}
+          transition={{ ...easeOut, delay: 0.6 }}
           className="flex flex-col gap-2"
         >
           {qualifiedLeads.map((lead) => (

@@ -13,6 +13,7 @@ import {
   FeatureDescription,
 } from "./ui/features";
 import { Button } from "./ui/button";
+import { MeetingCalendar } from "./meeting-calendar";
 
 export const MeetingFeature = () => {
   return (
@@ -41,7 +42,7 @@ export const MeetingFeature = () => {
         <Features className="lg:grid-cols-2 pb-0">
           <FeatureItem className="lg:col-span-2">
             <FeatureItemImage>
-              <div className="min-h-[450px]"></div>
+              <MeetingCalendar />
             </FeatureItemImage>
             <FeatureItemContent>
               <FeatureItemTitle>
@@ -54,7 +55,7 @@ export const MeetingFeature = () => {
               </FeatureItemDescription>
             </FeatureItemContent>
           </FeatureItem>
-          <FeatureItem>
+          {/* <FeatureItem>
             <FeatureItemImage>
               <div className="min-h-[450px]"></div>
             </FeatureItemImage>
@@ -80,7 +81,7 @@ export const MeetingFeature = () => {
                 a clear record.
               </FeatureItemDescription>
             </FeatureItemContent>
-          </FeatureItem>
+          </FeatureItem> */}
         </Features>
       </SectionContent>
     </Section>

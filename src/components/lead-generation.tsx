@@ -14,6 +14,7 @@ import {
 } from "./ui/features";
 import { Button } from "./ui/button";
 import { LeadVerticalCarousel } from "./lead-vertical-carousel";
+import { LeadDataTable } from "./lead-table-data";
 
 export const LeadGeneration = () => {
   return (
@@ -42,7 +43,7 @@ export const LeadGeneration = () => {
         <Features className="lg:grid-cols-3 pb-0">
           <FeatureItem className="col-span-2">
             <FeatureItemImage>
-              <div className="min-h-[450px]"></div>
+              <LeadDataTable />
             </FeatureItemImage>
             <FeatureItemContent>
               <FeatureItemTitle>

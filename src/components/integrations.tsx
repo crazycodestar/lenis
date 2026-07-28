@@ -3,6 +3,18 @@ import { ArrowRightIcon } from "lucide-react";
 import { Section, SectionContent } from "@/components/ui/section";
 import { Button } from "@/components/ui/button";
 
+const integrations = [
+  { name: "Notion", domain: "notion.so" },
+  { name: "HubSpot", domain: "hubspot.com" },
+  { name: "Stripe", domain: "stripe.com" },
+  { name: "Slack", domain: "slack.com" },
+  { name: "Salesforce", domain: "salesforce.com" },
+  { name: "Intercom", domain: "intercom.com" },
+  { name: "LinkedIn", domain: "linkedin.com" },
+  { name: "Zoom", domain: "zoom.us" },
+  { name: "Gmail", domain: "gmail.com" },
+] as const;
+
 export function Integrations() {
   return (
     <Section>
@@ -26,12 +38,18 @@ export function Integrations() {
               Browse integrations <ArrowRightIcon />
             </Button>
           </div>
-          <div className="py-2 grid grid-cols-[repeat(9,80px)] gap-6 mask-[linear-gradient(to_right,transparent,black_30%,black_70%,transparent_100%)]">
-            {Array.from({ length: 9 }).map((_, index) => (
+          <div className="grid grid-cols-[repeat(9,70px)] gap-6 mask-[linear-gradient(to_right,transparent,black_30%,black_70%,transparent_100%)]">
+            {integrations.map((integration) => (
               <div
-                key={index}
-                className="w-full aspect-square bg-background rounded-lg border ring-2 ring-muted"
-              ></div>
+                key={integration.domain}
+                className="flex w-full aspect-square items-center justify-center bg-background rounded-lg border ring-2 ring-muted"
+              >
+                <img
+                  src={`https://www.google.com/s2/favicons?domain=${integration.domain}&sz=64`}
+                  alt={integration.name}
+                  className="size-8"
+                />
+              </div>
             ))}
           </div>
         </div>
