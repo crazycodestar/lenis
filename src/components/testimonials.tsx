@@ -6,16 +6,16 @@ const testimonials = [
       "Lenis cut our prospecting time in half. We went from chasing cold lists to starting every week with qualified conversations.",
     name: "Maya Chen",
     role: "VP of Sales",
-    company: "Granola",
-    logo: "/logos/granola.svg",
+    company: "Vercel",
+    logo: "https://www.google.com/s2/favicons?domain=vercel.com&sz=64",
   },
   {
     quote:
       "The AI lead scoring is uncannily accurate. Our close rate jumped because reps only spend time on people who actually fit.",
     name: "Jordan Hale",
     role: "Head of Growth",
-    company: "Attio",
-    logo: "/logos/Attio.svg",
+    company: "Airtable",
+    logo: "https://www.google.com/s2/favicons?domain=airtable.com&sz=64",
   },
   {
     quote:
@@ -23,7 +23,7 @@ const testimonials = [
     name: "Sam Okonkwo",
     role: "Founder",
     company: "Linear",
-    logo: "/logos/linear.svg",
+    logo: "https://www.google.com/s2/favicons?domain=linear.app&sz=64",
   },
 ];
 

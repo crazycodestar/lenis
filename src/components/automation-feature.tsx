@@ -15,6 +15,7 @@ import {
 import { Button } from "./ui/button";
 import { LeadKanban } from "./lead-kanban";
 import { ProcessIllustration } from "./process-illustration";
+import { EmailIllustration } from "./email-illustration";
 
 export const AutomationFeature = () => {
   return (
@@ -71,7 +72,7 @@ export const AutomationFeature = () => {
           </FeatureItem>
           <FeatureItem>
             <FeatureItemImage>
-              <div className="min-h-[450px]"></div>
+              <EmailIllustration />
             </FeatureItemImage>
             <FeatureItemContent className="lg:pl-6">
               <FeatureItemTitle>Auto-respond in LinkedIn DMs</FeatureItemTitle>

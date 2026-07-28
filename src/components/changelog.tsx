@@ -23,9 +23,9 @@ export function Changelog({
 
         <div className="overflow-x-auto scrollbar-hide">
           <div
-            className="relative grid w-fit gap-0 px-6"
+            className="relative grid grid--2 w-fit gap-0 px-6"
             style={{
-              gridTemplateColumns: `repeat(${entries.length}, minmax(240px, 280px))`,
+              gridTemplateColumns: `repeat(${entries.length}, minmax(240px, 1fr))`,
             }}
           >
             <div

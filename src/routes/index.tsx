@@ -4,9 +4,9 @@ import { SocialProof } from "@/components/social-proof";
 import { AboutUs } from "@/components/about-us";
 import { LeadGeneration } from "@/components/lead-generation";
 import { AutomationFeature } from "@/components/automation-feature";
-import { MeetingFeature } from "@/components/meeting-feature";
+import { TaskFeature } from "@/components/task-feature";
 import { Integrations } from "@/components/integrations";
-import { DeveloperFeatures } from "@/components/developer-features";
+// import { DeveloperFeatures } from "@/components/developer-features";
 import { Testimonials } from "@/components/testimonials";
 import { Security } from "@/components/security";
 import { Changelog } from "@/components/changelog";
@@ -25,9 +25,9 @@ function HomePage() {
       <AboutUs />
       <LeadGeneration />
       <AutomationFeature />
-      <MeetingFeature />
+      <TaskFeature />
       <Integrations />
-      <DeveloperFeatures />
+      {/* <DeveloperFeatures /> */}
       <Testimonials />
       <Security />
       <Changelog />

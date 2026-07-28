@@ -46,7 +46,7 @@ export function Footer() {
   return (
     <footer>
       <Section className="border-b-0">
-        <SectionContent className="flex flex-col gap-16 py-16">
+        <SectionContent className="flex flex-col gap-16 py-16 px-6">
           <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-5">
             <div className="flex flex-col gap-4 lg:col-span-1">
               <Link

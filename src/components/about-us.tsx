@@ -1,5 +1,4 @@
 import { Section, SectionContent } from "./ui/section";
-import { cn } from "@/lib/utils";
 import {
   FeatureCard,
   FeatureCardContent,
@@ -7,21 +6,6 @@ import {
   FeatureCardImage,
   FeatureCardTitle,
 } from "@/components/ui/feature-card";
-
-const features = [
-  {
-    title: "Speed and precision",
-    description: "Fast and accurate for your sales team.",
-  },
-  {
-    title: "Reliable at scale",
-    description: "Handles large volumes with ease.",
-  },
-  {
-    title: "Crafted to perfection",
-    description: "Built to fit your workflow.",
-  },
-];
 
 export function AboutUs() {
   return (
@@ -36,28 +20,47 @@ export function AboutUs() {
         </h2>
         <div className="overflow-x-auto scrollbar-hide mt-12">
           <div className="grid w-fit gap-3 grid-cols-[repeat(3,minmax(350px,1fr))]">
-            {features.map((feature, index) => (
-              <div
-                key={index}
-                className={cn(
-                  !index && "pl-3",
-                  index === features.length - 1 && "pr-3",
-                )}
-              >
-                <FeatureCard className="h-full">
-                  <FeatureCardImage />
-                  <FeatureCardContent>
-                    <FeatureCardTitle>
-                      {feature.title}
-                      {". "}
-                      <FeatureCardDescription>
-                        {feature.description}
-                      </FeatureCardDescription>
-                    </FeatureCardTitle>
-                  </FeatureCardContent>
-                </FeatureCard>
-              </div>
-            ))}
+            <div className="pl-3">
+              <FeatureCard className="h-full">
+                <FeatureCardImage />
+                <FeatureCardContent>
+                  <FeatureCardTitle>
+                    Speed and precision.{" "}
+                    <FeatureCardDescription>
+                      Fast and accurate for your sales team.
+                    </FeatureCardDescription>
+                  </FeatureCardTitle>
+                </FeatureCardContent>
+              </FeatureCard>
+            </div>
+            <div>
+              <FeatureCard className="h-full">
+                <FeatureCardImage />
+                <FeatureCardContent>
+                  <FeatureCardTitle>
+                    Reliable at scale.{" "}
+                    <FeatureCardDescription>
+                      Handles large volumes with ease.
+                    </FeatureCardDescription>
+                  </FeatureCardTitle>
+                </FeatureCardContent>
+              </FeatureCard>
+            </div>
+            <div className="pr-3">
+              <FeatureCard className="h-full">
+                <FeatureCardImage>
+                  {/* <CraftedIllustration /> */}
+                </FeatureCardImage>
+                <FeatureCardContent>
+                  <FeatureCardTitle>
+                    Crafted to perfection.{" "}
+                    <FeatureCardDescription>
+                      Built to fit your workflow.
+                    </FeatureCardDescription>
+                  </FeatureCardTitle>
+                </FeatureCardContent>
+              </FeatureCard>
+            </div>
           </div>
         </div>
       </SectionContent>

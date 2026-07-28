@@ -137,6 +137,8 @@ export function LeadVerticalCarousel() {
     return () => clearInterval(interval);
   }, []);
 
+  const spacing = 200;
+
   return (
     <div className="grid grid-cols-1 grid-rows-1 h-full relative mask-[linear-gradient(to_bottom,transparent,black_10%,black_90%,transparent_100%)]">
       {profiles.map((profile, baseIndex) => {
@@ -146,12 +148,12 @@ export function LeadVerticalCarousel() {
           <motion.div
             key={profile.email}
             initial={{
-              y: getPosition(baseIndex, profiles.length) * 220,
+              y: getPosition(baseIndex, profiles.length) * spacing,
               zIndex: getZIndex(baseIndex, profiles.length),
               opacity: getOpacityIndex(baseIndex, profiles.length),
             }}
             animate={{
-              y: getPosition(index, profiles.length) * 220,
+              y: getPosition(index, profiles.length) * spacing,
               zIndex: getZIndex(index, profiles.length),
               opacity: getOpacityIndex(index, profiles.length),
             }}
@@ -162,6 +164,9 @@ export function LeadVerticalCarousel() {
               bounce: 0,
             }}
             className="col-start-1 row-start-1 h-fit my-auto mx-auto"
+            style={{
+              scale: 0.9,
+            }}
           >
             <LeadCard profile={profile} />
           </motion.div>

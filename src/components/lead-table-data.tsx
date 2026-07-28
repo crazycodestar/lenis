@@ -203,7 +203,7 @@ export function LeadDataTable() {
   return (
     <div className="relative -mr-3 pl-12 pt-12 mask-[linear-gradient(to_bottom,black,black_65%,transparent_100%)]">
       <div className="absolute inset-0 -z-10 h-full w-full bg-transparent bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:14px_14px]" />
-      <div className="p-1.5 rounded-lg border border-muted-foreground/20">
+      <div className="p-1.5 rounded-lg bg-background border border-muted-foreground/20">
         <div className="overflow-hidden border border-muted-foreground/20 rounded-md">
           <DataTable />
         </div>
