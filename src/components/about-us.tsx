@@ -22,7 +22,12 @@ export function AboutUs() {
           <div className="grid w-fit gap-3 grid-cols-[repeat(3,minmax(350px,1fr))]">
             <div className="pl-3">
               <FeatureCard className="h-full">
-                <FeatureCardImage />
+                <FeatureCardImage className="flex items-center justify-center">
+                  <img
+                    src="/speed-and-precision.svg"
+                    alt="Speed and precision"
+                  />
+                </FeatureCardImage>
                 <FeatureCardContent>
                   <FeatureCardTitle>
                     Speed and precision.{" "}
@@ -35,7 +40,9 @@ export function AboutUs() {
             </div>
             <div>
               <FeatureCard className="h-full">
-                <FeatureCardImage />
+                <FeatureCardImage className="flex items-center justify-center">
+                  <img src="/reliable-at-scale.svg" alt="Reliable at scale" />
+                </FeatureCardImage>
                 <FeatureCardContent>
                   <FeatureCardTitle>
                     Reliable at scale.{" "}
@@ -48,8 +55,11 @@ export function AboutUs() {
             </div>
             <div className="pr-3">
               <FeatureCard className="h-full">
-                <FeatureCardImage>
-                  {/* <CraftedIllustration /> */}
+                <FeatureCardImage className="flex items-center justify-center">
+                  <img
+                    src="/crafted-to-perfection.svg"
+                    alt="Crafted to perfection"
+                  />
                 </FeatureCardImage>
                 <FeatureCardContent>
                   <FeatureCardTitle>

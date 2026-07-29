@@ -188,7 +188,7 @@ export function DataTable({
         </motion.div>
       </div>
 
-      <div className="min-h-0 flex-1 overflow-auto">
+      <div className="min-h-0 flex-1 overflow-hidden">
         <motion.table
           className="w-max min-w-full border-collapse text-left"
           initial="initial"
