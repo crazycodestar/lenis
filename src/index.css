@@ -227,6 +227,26 @@
   }
 }
 
+@keyframes rotate-clockwise {
+  from {
+    transform: rotateZ(calc(var(--index) * 360deg / var(--total-items)));
+  }
+
+  to {
+    transform: rotateZ(calc(var(--index) * 360deg / var(--total-items) + 360deg));
+  }
+}
+
+@keyframes rotate-counter-clockwise {
+  from {
+    transform: rotateZ(calc(var(--index) * 360deg * -1 / var(--total-items)));
+  }
+
+  to {
+    transform: rotateZ(calc(var(--index) * 360deg * -1 / var(--total-items) - 360deg));
+  }
+}
+
 @layer utilities {
   .scrollbar-hide {
     -ms-overflow-style: none;
@@ -245,6 +265,14 @@
   .animate-hero-enter-blur {
     animation: hero-enter-blur 3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     opacity: 0;
+  }
+
+  .animate-rotate-clockwise {
+    animation: rotate-clockwise 60s linear infinite;
+  }
+
+  .animate-rotate-counter-clockwise {
+    animation: rotate-counter-clockwise 60s linear infinite;
   }
 
   @media (prefers-reduced-motion: reduce) {

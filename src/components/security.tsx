@@ -9,25 +9,9 @@ import {
   FeatureCardImage,
   FeatureCardTitle,
 } from "@/components/ui/feature-card";
-import { cn } from "@/lib/utils";
-
-const features = [
-  {
-    title: "Role-based access control",
-    description:
-      "Give every seat the right permissions, from SDRs to admins, without exposing sensitive pipeline data.",
-  },
-  {
-    title: "SOC 2 & GDPR compliance",
-    description:
-      "Enterprise-grade controls for data handling, retention, and privacy so you can sell with confidence.",
-  },
-  {
-    title: "SSO integration",
-    description:
-      "Connect Okta, Azure AD, Google Workspace, and more so your team signs in the way IT already trusts.",
-  },
-] as const;
+import { SocIllustration } from "./soc-illustration";
+import { RoleBasedAccessIllustration } from "./role-based-access-illustration";
+import { SsoIllustration } from "./sso-illustration";
 
 export function Security() {
   return (
@@ -52,28 +36,54 @@ export function Security() {
         </div>
         <div className="overflow-x-auto scrollbar-hide">
           <div className="grid w-fit gap-3 grid-cols-[repeat(3,minmax(350px,1fr))]">
-            {features.map((feature, index) => (
-              <div
-                key={feature.title}
-                className={cn(
-                  !index && "pl-3",
-                  index === features.length - 1 && "pr-3",
-                )}
-              >
-                <FeatureCard className="h-full">
-                  <FeatureCardImage />
-                  <FeatureCardContent>
-                    <FeatureCardTitle>
-                      {feature.title}
-                      {". "}
-                      <FeatureCardDescription>
-                        {feature.description}
-                      </FeatureCardDescription>
-                    </FeatureCardTitle>
-                  </FeatureCardContent>
-                </FeatureCard>
-              </div>
-            ))}
+            <div className="pl-3">
+              <FeatureCard className="h-full">
+                <FeatureCardImage>
+                  <RoleBasedAccessIllustration />
+                </FeatureCardImage>
+                <FeatureCardContent>
+                  <FeatureCardTitle>
+                    Role-based access control.{" "}
+                    <FeatureCardDescription>
+                      Give every seat the right permissions, from SDRs to
+                      admins, without exposing sensitive pipeline data.
+                    </FeatureCardDescription>
+                  </FeatureCardTitle>
+                </FeatureCardContent>
+              </FeatureCard>
+            </div>
+            <div>
+              <FeatureCard className="h-full">
+                <FeatureCardImage>
+                  <SocIllustration />
+                </FeatureCardImage>
+                <FeatureCardContent>
+                  <FeatureCardTitle>
+                    SOC 2 & GDPR compliance.{" "}
+                    <FeatureCardDescription>
+                      Enterprise-grade controls for data handling, retention,
+                      and privacy so you can sell with confidence.
+                    </FeatureCardDescription>
+                  </FeatureCardTitle>
+                </FeatureCardContent>
+              </FeatureCard>
+            </div>
+            <div className="pr-3">
+              <FeatureCard className="h-full">
+                <FeatureCardImage>
+                  <SsoIllustration />
+                </FeatureCardImage>
+                <FeatureCardContent>
+                  <FeatureCardTitle>
+                    SSO integration.{" "}
+                    <FeatureCardDescription>
+                      Connect Okta, Azure AD, Google Workspace, and more so your
+                      team signs in the way IT already trusts.
+                    </FeatureCardDescription>
+                  </FeatureCardTitle>
+                </FeatureCardContent>
+              </FeatureCard>
+            </div>
           </div>
         </div>
       </SectionContent>

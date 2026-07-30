@@ -1,3 +1,4 @@
+import { cn } from "@/lib/utils";
 import {
   BoldIcon,
   ItalicIcon,
@@ -7,8 +8,7 @@ import {
   UnderlineIcon,
   XIcon,
 } from "lucide-react";
-import type { ReactNode } from "react";
-import { cn } from "@/lib/utils";
+import { type ReactNode } from "react";
 
 type EmailDraft = {
   to: {
@@ -93,7 +93,7 @@ const drafts: EmailDraft[] = [
 
 export function EmailIllustration() {
   return (
-    <div className="relative flex min-h-[520px] items-start justify-center overflow-hidden px-6 pt-16 pb-10 mask-[linear-gradient(to_bottom,black,black_88%,transparent_100%)]">
+    <div className="relative flex h-full items-start justify-center overflow-hidden px-6 pt-24 pb-6 mask-[linear-gradient(to_bottom,black,black_88%,transparent_100%)]">
       <div className="absolute inset-0 h-full w-full bg-background bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-size-[14px_14px]" />
 
       <div className="relative z-10 w-full max-w-md">
