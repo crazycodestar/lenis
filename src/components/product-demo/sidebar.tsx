@@ -8,7 +8,6 @@ import {
   FormInputIcon,
   GlobeIcon,
   HomeIcon,
-  LightbulbIcon,
   MailIcon,
   MessageSquareIcon,
   SidebarCloseIcon,
